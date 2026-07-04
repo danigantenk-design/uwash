@@ -9,7 +9,7 @@
 <body class="bg-red-900 text-white p-8">
     
     <div class="max-w-7xl mx-auto">
-        <h1 class="text-3xl font-bold mb-8 text-center">Popular Films</h1>
+        <h1 class="text-3xl font-bold mb-8 text-center">Popularms</h1>
         
         <!-- Grid Layout -->
         <div class="grid grid-cols-2 md:grid-cols-5 gap-6">
